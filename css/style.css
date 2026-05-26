@@ -1,0 +1,328 @@
+/* ── Reset & Base ── */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Courier New", Courier, monospace;
+        background-color: #ffffff;
+        color: #222222;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      a {
+        color: #1a73e8;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* ── Header ── */
+      header {
+        border-bottom: 1px solid #dddddd;
+        padding: 12px 40px;
+      }
+
+      .header_ {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        font-size: 22px;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+
+      .logo::before {
+        content: "A";
+        display: inline-block;
+        background-color: #222;
+        color: #fff;
+        width: 32px;
+        height: 32px;
+        line-height: 32px;
+        text-align: center;
+        font-size: 18px;
+      }
+
+      .header_buttons {
+        display: flex;
+        gap: 8px;
+      }
+
+      .header_buttons button {
+        background: none;
+        border: none;
+        font-family: "Courier New", Courier, monospace;
+        font-size: 14px;
+        cursor: pointer;
+        padding: 4px 10px;
+        color: #222;
+      }
+
+      .header_buttons button:hover {
+        text-decoration: underline;
+      }
+
+      /* ── Sections shared ── */
+      section {
+        padding: 48px 40px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      section h2 {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 16px;
+      }
+
+      section p {
+        margin-bottom: 12px;
+      }
+
+      /* ── About ── */
+      .about_me {
+        display: block;
+      }
+
+      .about_container {
+        margin-bottom: 24px;
+      }
+
+      .name h2 {
+        font-size: 32px;
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+
+      .role {
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 16px;
+      }
+
+      .my_img {
+        margin: 24px 0;
+      }
+
+      .my_img img {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+        border: 1px solid #ccc;
+      }
+
+      .btn {
+        display: flex;
+        gap: 12px;
+        margin-top: 20px;
+      }
+
+      .btn button {
+        font-family: "Courier New", Courier, monospace;
+        font-size: 14px;
+        padding: 8px 20px;
+        cursor: pointer;
+        border: 1px solid #222;
+        background: none;
+      }
+
+      .btn button.contact {
+        background-color: #222;
+        color: #fff;
+      }
+
+      .btn button.hire {
+        background-color: #fff;
+        color: #222;
+      }
+
+      .btn button:hover {
+        opacity: 0.8;
+      }
+
+      /* ── Divider ── */
+      .divider {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 0 40px;
+      }
+
+      /* ── Skills ── */
+      .skills h2 {
+        margin-bottom: 20px;
+      }
+
+      .skills_grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+
+      .skill_item h4 {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 6px;
+      }
+
+      .skill_item p {
+        font-size: 14px;
+        color: #444;
+      }
+
+      /* ── Tech tags ── */
+      .tech_tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+      }
+
+      .tech_tags span {
+        border: 1px solid #aaa;
+        padding: 3px 10px;
+        font-size: 13px;
+        font-family: "Courier New", Courier, monospace;
+      }
+
+      /* ── Education ── */
+      .education_list {
+        list-style: none;
+        border-left: 2px solid #222;
+        padding-left: 20px;
+      }
+
+      .education_list li {
+        margin-bottom: 20px;
+        position: relative;
+      }
+
+      .education_list li::before {
+        content: "";
+        position: absolute;
+        left: -26px;
+        top: 6px;
+        width: 8px;
+        height: 8px;
+        background: #222;
+        border-radius: 50%;
+      }
+
+      .education_list .year {
+        font-size: 12px;
+        color: #888;
+        margin-bottom: 2px;
+      }
+
+      .education_list .school {
+        font-size: 15px;
+        font-weight: bold;
+      }
+
+      .education_list .level {
+        font-size: 13px;
+        color: #555;
+      }
+
+      /* ── Achievements ── */
+      .achivements h2 {
+        margin-bottom: 20px;
+      }
+
+      .achievements_list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .achievement_item {
+        border-left: 3px solid #222;
+        padding-left: 16px;
+      }
+
+      .achievement_item h4 {
+        font-size: 15px;
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+
+      .achievement_item p {
+        font-size: 14px;
+        color: #444;
+        margin: 0;
+      }
+
+      /* ── Projects ── */
+      .my_works h2 {
+        margin-bottom: 8px;
+      }
+
+      .works_intro {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 28px;
+      }
+
+      .project_card {
+        margin-bottom: 36px;
+        border-top: 1px solid #ddd;
+        padding-top: 24px;
+      }
+
+      .project_card img {
+        width: 100%;
+        max-width: 500px;
+        display: block;
+        margin: 16px auto;
+        border: 1px solid #ccc;
+      }
+
+      .project_card h3 {
+        font-size: 17px;
+        font-weight: bold;
+        margin-bottom: 8px;
+      }
+
+      .project_card p {
+        font-size: 14px;
+        color: #444;
+        margin-bottom: 10px;
+      }
+
+      .project_card a {
+        font-size: 13px;
+        font-style: italic;
+      }
+
+      /* ── Contact / Footer ── */
+      footer {
+        border-top: 1px solid #ddd;
+        padding: 32px 40px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .footer_links {
+        display: flex;
+        gap: 20px;
+        margin-top: 12px;
+        flex-wrap: wrap;
+      }
+
+      .footer_links a {
+        font-size: 14px;
+      }
+
+      .footer_note {
+        margin-top: 24px;
+        font-size: 12px;
+        color: #aaa;
+      }
