@@ -82,24 +82,25 @@
               in my academics and I engage well in new opportunities. I use a
               logical approach when it comes to problem solving.
             </p>
+            <div class="btn">
+              <button
+                class="contact"
+                onclick="
+                  document
+                    .querySelector('footer')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                Contact Me
+              </button>
+              <button class="hire">Hire</button>
+            </div>
           </div>
         </div>
       </div>
+
       <div class="my_img">
         <img src="./images/image.png" alt="Asiya Ahmed" />
-      </div>
-      <div class="btn">
-        <button
-          class="contact"
-          onclick="
-            document
-              .querySelector('footer')
-              .scrollIntoView({ behavior: 'smooth' })
-          "
-        >
-          Contact Me
-        </button>
-        <button class="hire">Hire</button>
       </div>
     </section>
 
@@ -112,23 +113,23 @@
         <div class="skill_item">
           <h4>Leadership</h4>
           <p>
-            Demonstrated leadership in the science and technology club by
-            teaching students from 2022–2024. Also led programming sessions
-            under the IT club.
+            I have been demostrating leadership at my highschool in the science
+            and technology club by teaching students from 2022–2024. Also led
+            programming sessions under the IT club.
           </p>
         </div>
         <div class="skill_item">
           <h4>Problem Solving</h4>
           <p>
-            Strong analytical skills to break down complex problems into
-            manageable components and develop strategic plans to address them.
+            I break down complex problems into manageable components and develop
+            strategic plans to address them.
           </p>
         </div>
         <div class="skill_item">
           <h4>Web Development</h4>
           <p>
-            Experience in HTML, CSS, JavaScript, and Node.js. Can build
-            responsive websites and use Git for version control.
+            I am a full-stack web developer. I can build responsive websites and
+            use Git for version control.
           </p>
         </div>
         <div class="skill_item">
@@ -144,6 +145,7 @@
         <span>HTML</span>
         <span>CSS</span>
         <span>JavaScript</span>
+        <span>Express</span>
         <span>Node.js</span>
         <span>Git</span>
         <span>React</span>
@@ -198,8 +200,11 @@
         <div class="achievement_item">
           <h4>Foka STEM Center Certificate</h4>
           <p>
-            Received a certificate of participation from the Foka STEM Center
-            for contributions to science and engineering activities.
+            I have particpated in the 8th annual Local Science and Engineering
+            Fair organized by Foka STEM Center, where I showcased my project and
+            earned a certificate of recognition for my efforts and achievements.
+            And I was able to develop a full-stck website collaborating with my
+            team mates in the ODMS project and presented it on the fair.
           </p>
           <a
             href="https://asiya-porfolio.netlify.app/assets/Asiya's_FOKA_Certificate.jpg"
@@ -223,7 +228,7 @@
           <h4>Science &amp; Technology Club</h4>
           <p>
             Active member and leader in the school's Science and Technology club
-            from 2022 to 2024, organizing and teaching sessions.
+            from 2022 to 2024, organizing sessions.
           </p>
           <a
             href="https://asiya-porfolio.netlify.app/assets/scie-tech.jpg"
@@ -246,8 +251,8 @@
         <div class="achievement_item">
           <h4>ORS Project</h4>
           <p>
-            Contributed to the ORS project, applying web development and
-            problem-solving skills in a real-world context.
+            I have designed and developed an application for our schools's
+            students registration system under the IT club of my highschool.
           </p>
           <a
             href="https://asiya-porfolio.netlify.app/assets/ORSproject.jpg"
@@ -270,73 +275,81 @@
           for creating impactful and innovative digital experiences.
         </p>
 
-        <!-- Project 1 -->
-        <div class="project_card">
-          <h3>ODMS — Online Document Management System</h3>
-          <img
-            src="https://asiya-porfolio.netlify.app/assets/odms-crop.png"
-            alt="ODMS Project"
-          />
-          <p>
-            An online document management system that allows users to store,
-            organize, and retrieve documents efficiently. Built with a focus on
-            usability and clean interface design.
-          </p>
-          <a href="https://asiya-porfolio.netlify.app/#projects" target="_blank"
-            >read more →</a
-          >
-        </div>
+        <div class="projects_list">
+          <!-- Project 1 -->
+          <div class="project_card">
+            <h3>ODMS — Online Document Management System</h3>
+            <img
+              src="https://asiya-porfolio.netlify.app/assets/odms-crop.png"
+              alt="ODMS Project"
+            />
+            <p>
+              An online document management system that allows users to store,
+              organize, and retrieve documents efficiently. Built with a focus
+              on usability and clean interface design.
+            </p>
+            <a
+              href="https://asiya-porfolio.netlify.app/#projects"
+              target="_blank"
+              >read more →</a
+            >
+          </div>
 
-        <!-- Project 2 -->
-        <div class="project_card">
-          <h3>Personal Portfolio Website</h3>
-          <img
-            src="https://asiya-porfolio.netlify.app/assets/first_page.png"
-            alt="Portfolio Project"
-          />
-          <p>
-            My personal portfolio website showcasing my skills, projects, and
-            achievements. Designed and developed from scratch using HTML, CSS,
-            and JavaScript.
-          </p>
-          <a href="https://asiya-porfolio.netlify.app" target="_blank"
-            >visit site →</a
-          >
-        </div>
+          <!-- Project 2 -->
+          <div class="project_card">
+            <h3>Personal Portfolio Website</h3>
+            <img
+              src="https://asiya-porfolio.netlify.app/assets/first_page.png"
+              alt="Portfolio Project"
+            />
+            <p>
+              My personal portfolio website showcasing my skills, projects, and
+              achievements. Designed and developed from scratch using HTML, CSS,
+              and JavaScript.
+            </p>
+            <a href="https://asiya-porfolio.netlify.app" target="_blank"
+              >visit site →</a
+            >
+          </div>
 
-        <!-- Project 3 -->
-        <div class="project_card">
-          <h3>Apple Landing Page Clone</h3>
-          <img
-            src="https://asiya-porfolio.netlify.app/assets/appleProject.png"
-            alt="Apple Project"
-          />
-          <p>
-            A pixel-accurate clone of Apple's product landing page, built to
-            practice responsive layout and CSS animation techniques.
-          </p>
-          <a href="https://asiya-porfolio.netlify.app/#projects" target="_blank"
-            >read more →</a
-          >
-        </div>
+          <!-- Project 3 -->
+          <div class="project_card">
+            <h3>Apple Landing Page Clone</h3>
+            <img
+              src="https://asiya-porfolio.netlify.app/assets/appleProject.png"
+              alt="Apple Project"
+            />
+            <p>
+              A pixel-accurate clone of Apple's product landing page, built to
+              practice responsive layout and CSS animation techniques.
+            </p>
+            <a
+              href="https://asiya-porfolio.netlify.app/#projects"
+              target="_blank"
+              >read more →</a
+            >
+          </div>
 
-        <!-- Project 4 -->
-        <div class="project_card">
-          <h3>Puppy Adoption Page</h3>
-          <img
-            src="https://asiya-porfolio.netlify.app/assets/puppyProject.png"
-            alt="Puppy Project"
-          />
-          <p>
-            A fun, interactive puppy adoption web page designed to practice
-            UI/UX skills with a friendly, engaging interface.
-          </p>
-          <a href="https://asiya-porfolio.netlify.app/#projects" target="_blank"
-            >read more →</a
-          >
+          <!-- Project 4 -->
+          <div class="project_card">
+            <h3>Puppy Adoption Page</h3>
+            <img
+              src="https://asiya-porfolio.netlify.app/assets/puppyProject.png"
+              alt="Puppy Project"
+            />
+            <p>
+              A fun, interactive puppy adoption web page designed to practice
+              UI/UX skills with a friendly, engaging interface.
+            </p>
+            <a
+              href="https://asiya-porfolio.netlify.app/#projects"
+              target="_blank"
+              >read more →</a
+            >
+          </div>
         </div>
       </div>
-
+      <hr class="divider" />
       <div class="works">
         <p>
           <strong>2+</strong> Projects Delivered &nbsp;&nbsp;
@@ -344,15 +357,51 @@
           <strong>2+</strong> Lovely Feedbacks
         </p>
       </div>
+      <hr class="divider" />
     </section>
 
-    <!-- ── FOOTER / CONTACT ── -->
-    <footer>
+    <!-- Email section -->
+    <!-- <hr class="divider" /> -->
+
+    <section>
       <h2>Let's Talk!</h2>
       <p>
         An open invitation to connect and explore collaborative opportunities.
         Feel free to reach out via any of the links below.
       </p>
+
+      <form
+        action="assiyaahmed75@gmail.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <div class="inputs">
+          <div class="name_email">
+            Name:<br />
+            <input class="name" type="text" name="name" /><br />
+            E-mail:<br />
+            <input class="email" type="text" name="mail" /><br />
+          </div>
+          <div class="com">
+            Comment:<br />
+            <input
+              class="comment"
+              type="text"
+              name="comment"
+              size="50"
+            /><br /><br />
+          </div>
+        </div>
+        <div class="mail_btn">
+          <input class="mail_btn_submit" type="submit" value="Send" />
+          <input class="mail_btn_reset" type="reset" value="Reset" />
+        </div>
+      </form>
+    </section>
+
+    <!-- ── FOOTER / CONTACT ── -->
+    <footer>
+      <h3>Accounts</h3>
       <div class="footer_links">
         <a href="https://t.me/AsiyaAhmedIbrahim" target="_blank">Telegram</a>
         <a href="https://github.com/asiya-ahmed-ibrahim" target="_blank"
@@ -367,7 +416,7 @@
         <a href="assiyaahmed75@gmail.com">Email</a>
       </div>
       <p class="footer_note">
-        Copyright © 2024 Asiya Ahmed. All rights reserved.
+        Copyright © 2026 Asiya Ahmed. All rights reserved.
       </p>
     </footer>
   </body>

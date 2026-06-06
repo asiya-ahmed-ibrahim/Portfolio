@@ -79,60 +79,107 @@
       }
 
       section h2 {
-        font-size: 24px;
+        font-size: 28px;
         font-weight: bold;
-        margin-bottom: 16px;
+        margin-bottom: 18px;
       }
 
       section p {
-        margin-bottom: 12px;
+        margin-bottom: 14px;
+        font-size: 17px;
       }
 
       /* ── About ── */
       .about_me {
-        display: block;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 80%;
+        gap: 40px;
       }
 
       .about_container {
-        margin-bottom: 24px;
+        flex: 1;
+        padding-right: 30px;
       }
 
       .name h2 {
-        font-size: 32px;
+        font-size: 40px;
         font-weight: bold;
-        margin-bottom: 4px;
+        margin-bottom: 8px;
       }
 
       .role {
         color: #666;
-        font-size: 14px;
-        margin-bottom: 16px;
+        font-size: 16px;
+        margin-bottom: 20px;
+        margin-top: 50px;
       }
 
       .my_img {
-        margin: 24px 0;
+        width: 320px;
+        min-width: 280px;
+        margin: 0;
       }
 
       .my_img img {
-        width: 160px;
-        height: 160px;
+        width: 100%;
+        height: auto;
         object-fit: cover;
         border: 1px solid #ccc;
+        border-radius: 1000px;
+        display: block;
       }
 
       .btn {
         display: flex;
         gap: 12px;
-        margin-top: 20px;
+        margin-top: 24px;
       }
 
       .btn button {
         font-family: "Courier New", Courier, monospace;
-        font-size: 14px;
-        padding: 8px 20px;
+        font-size: 15px;
+        padding: 10px 22px;
         cursor: pointer;
         border: 1px solid #222;
         background: none;
+      }
+
+      .btn button.contact {
+        background-color: #222;
+        color: #fff;
+      }
+
+      .btn button.hire {
+        background-color: #fff;
+        color: #222;
+      }
+
+      .btn button:hover {
+        opacity: 0.8;
+      }
+
+      @media (max-width: 920px) {
+        .about_me {
+          flex-direction: column-reverse;
+          align-items: center;
+          text-align: center;
+        }
+
+        .about_container {
+          padding-right: 0;
+        }
+
+        .my_img {
+          width: 100%;
+          max-width: 360px;
+          margin-bottom: 32px;
+        }
+
+        .name h2 {
+          font-size: 34px;
+        }
       }
 
       .btn button.contact {
@@ -157,6 +204,11 @@
       }
 
       /* ── Skills ── */
+      .skills{
+        max-width: 80%;
+        margin: 0 auto;
+      }
+
       .skills h2 {
         margin-bottom: 20px;
       }
@@ -233,19 +285,28 @@
       }
 
       /* ── Achievements ── */
+      .achivements{
+        max-width: 80%;
+        margin: 0 auto;
+      }
+
       .achivements h2 {
         margin-bottom: 20px;
       }
 
       .achievements_list {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        /* display: flex; */
+        /* flex-direction: column; */
+        gap: 20px;
       }
 
       .achievement_item {
         border-left: 3px solid #222;
         padding-left: 16px;
+        margin-bottom: 20px;
+        margin-right: 20px;
       }
 
       .achievement_item h4 {
@@ -261,6 +322,11 @@
       }
 
       /* ── Projects ── */
+      .my_works{
+        max-width: 80%;
+        margin: 0 auto;
+      }
+
       .my_works h2 {
         margin-bottom: 8px;
       }
@@ -271,6 +337,12 @@
         margin-bottom: 28px;
       }
 
+      .projects_list{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
       .project_card {
         margin-bottom: 36px;
         border-top: 1px solid #ddd;
@@ -278,7 +350,9 @@
       }
 
       .project_card img {
-        width: 100%;
+        width: 700px;
+        height: auto;
+        /* width: 100%; */
         max-width: 500px;
         display: block;
         margin: 16px auto;
@@ -302,6 +376,58 @@
         font-style: italic;
       }
 
+      .works{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-top: 20px;
+      }
+
+      form .inputs{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      form{
+        align-items: center;
+      }
+      .name, .email{
+        width: 300px;
+        height: 30px;
+      }
+
+      .comment{
+        width: 300px;
+        height: 80px;
+      }
+      .mail_btn{
+        display: flex;
+        gap: 12px;
+        margin-top: 24px;
+        
+      }
+      .mail_btn_submit{
+        font-family: "Courier New", Courier, monospace;
+        font-size: 15px;
+        padding: 10px 22px;
+        cursor: pointer;
+        border: 1px solid #222;
+        background: none;
+        background-color: #222;
+        color: #fff;
+      }
+
+      .mail_btn_reset{
+        font-family: "Courier New", Courier, monospace;
+        font-size: 15px;
+        padding: 10px 22px;
+        cursor: pointer;
+        border: 1px solid #222;
+        background: none;
+        background-color: #fff;
+        color:#222;
+      }
+      
       /* ── Contact / Footer ── */
       footer {
         border-top: 1px solid #ddd;
